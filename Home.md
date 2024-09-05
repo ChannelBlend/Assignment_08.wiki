@@ -1,6 +1,6 @@
 # Overview
 
-Welcome to the Briskk team! This assignment is designed to assess your technical expertise and problem-solving abilities in a real-world context directly relevant to our omnichannel marketplace. You will be working on developing a **Data Ingestion Module**, a key component of our platform. The module will read product data from a provided sample sheet and handle various operations like image uploads, error handling, and logging.
+Welcome to the [Briskk](https://briskk.one) team! This assignment is designed to assess your technical expertise and problem-solving abilities in a real-world context directly relevant to our omnichannel marketplace. You will be working on developing a Data Ingestion Module, a key component of our platform. The module will read product data from a provided sample sheet and handle various operations like image uploads, error handling, and logging.
 
 This assignment should take approximately **15-20 hours** to complete. Please ensure your code is clean, maintainable, and well-documented.
 
@@ -106,4 +106,4 @@ Please don't hesitate to let us know if you want more details about the API sequ
 2. bhushan@channelblend.in
 3. vishal@channelblend.in
 
-Next round: ### **We will discuss the approach you have taken to solve above problem and your thought process while doing so.**
+**Next round:  We will discuss the approach you have taken to solve above problem and your thought process while doing so.**
