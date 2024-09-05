@@ -102,8 +102,8 @@ We look forward to seeing your work and potentially welcoming you to the Briskk 
 
 Please don't hesitate to let us know if you want more details about the API sequence to get started or if you have any other questions. We're here to help and ensure you have everything you need to complete the assignment successfully.
 
-For queries - reach out 
 1. contact@channelblend.in
 2. bhushan@channelblend.in
 3. vishal@channelblend.in
 
+Next round: ### **We will discuss the approach you have taken to solve above problem and your thought process while doing so.**
