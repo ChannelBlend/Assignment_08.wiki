@@ -107,3 +107,5 @@ Please don't hesitate to let us know if you want more details about the API sequ
 3. vishal@channelblend.in
 
 **Next round:  We will discuss the approach you have taken to solve above problem and your thought process while doing so.**
+
+![](https://briskk.one/_next/image?url=%2Fimages%2FLogo-whitegreen.png&w=256&q=75)
