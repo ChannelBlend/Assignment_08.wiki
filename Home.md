@@ -63,6 +63,7 @@ Design the service to be extensible.
 
 ## Technical Requirements
 
+- **System Design:** Include a high-level system architecture diagram that shows how the Data Ingestion Module fits into the larger system.
 - **Language:** Any language of your choice should work.
 - **Cloud Services:** AWS S3 for image storage or any service of your choice.
 - **Database:** PostgreSQL (you can use a local or cloud-based instance) or any SQL DB.
@@ -73,10 +74,10 @@ Design the service to be extensible.
 ## Deliverables
 
 1. **Code Repository:** A GitHub repository with the complete implementation.
-2. **README:** Include setup instructions, a description of the service, and details on how to run and test the module.
+2. **README:** Include setup instructions, a description of the service, and details on how to run and test the module 
 3. **API Documentation:** Document the API endpoint(s) using **OpenAPI (Swagger)** or a similar tool.
 4. **Unit Tests (Optional):** Provide unit tests for key components of the service.
-5. **Demo (Optional):** A brief video demonstrating the functionality of the module.
+5. **Demo :** An MVP demonstrating the functionality of the module
 
 ---
 
@@ -95,6 +96,14 @@ Design the service to be extensible.
 Submit your GitHub repository link along with any additional documentation or notes.  
 Please complete the assignment within the estimated timeframe of **15-20 hours**.
 
+Please feel free to use any resources that can help you, including **ChatGPT**, **Stack Overflow**, or any other tools or references that help you solve the problem efficiently. We'd like to encourage you to explore all options to enhance your solution.
+
 We look forward to seeing your work and potentially welcoming you to the Briskk team!
 
-Do let us know if you want more details about the API sequence to get started or if you have any other queries. We're here to help and ensure you have everything you need to complete the assignment successfully.
+Please don't hesitate to let us know if you want more details about the API sequence to get started or if you have any other questions. We're here to help and ensure you have everything you need to complete the assignment successfully.
+
+For queries - reach out 
+1. contact@channelblend.in
+2. bhushan@channelblend.in
+3. vishal@channelblend.in
+
